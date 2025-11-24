@@ -1,0 +1,13 @@
+langgraph
+langchain 
+langchain-google-genai 
+fastapi 
+uvicorn
+networkx 
+matplotlib
+SpeechRecognition
+pyttsx3
+openai
+django
+psycopg2
+django-cors-headers
